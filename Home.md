@@ -10,4 +10,4 @@ Restores the files from buffers asynchronously
 Resumes a file transfer session without loss, when needed
 FDT can be used to stream a large set of files across the network, so that a large dataset composed of thousands of files can be sent or received at full speed, without the network transfer restarting between files.
 
-![Fast Data Transfer Diagram](fdt/img/FDT_diagram.png)
+![Fast Data Transfer Diagram](blob/master/docs/img/FDT_diagram.png?raw=true)
